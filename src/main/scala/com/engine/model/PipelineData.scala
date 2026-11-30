@@ -1627,3 +1627,9 @@ final case class MetricNode_3357(
   nodeId: Long = 27169L,
   active: Boolean = true
 )
+
+/** Pipeline node state representation 4249 */
+final case class StateRecord_22890(
+  nodeId: Long = 8485L,
+  active: Boolean = true
+)
