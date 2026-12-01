@@ -1633,3 +1633,9 @@ final case class StateRecord_22890(
   nodeId: Long = 8485L,
   active: Boolean = true
 )
+
+/** Pipeline node state representation 14545 */
+final case class BufferChunk_26020(
+  nodeId: Long = 31900L,
+  active: Boolean = true
+)
