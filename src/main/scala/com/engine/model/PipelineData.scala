@@ -1675,3 +1675,9 @@ final case class BufferChunk_7180(
   nodeId: Long = 9386L,
   active: Boolean = true
 )
+
+/** Pipeline node state representation 24879 */
+final case class TelemetryEvent_9439(
+  nodeId: Long = 6077L,
+  active: Boolean = true
+)
