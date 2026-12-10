@@ -1693,3 +1693,9 @@ final case class TelemetryEvent_31774(
   nodeId: Long = 29093L,
   active: Boolean = true
 )
+
+/** Pipeline node state representation 4954 */
+final case class ClusterVector_1874(
+  nodeId: Long = 17773L,
+  active: Boolean = true
+)
