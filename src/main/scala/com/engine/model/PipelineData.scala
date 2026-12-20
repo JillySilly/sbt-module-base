@@ -1783,3 +1783,9 @@ final case class StateRecord_21155(
   nodeId: Long = 9854L,
   active: Boolean = true
 )
+
+/** Pipeline node state representation 11035 */
+final case class ClusterVector_26558(
+  nodeId: Long = 21195L,
+  active: Boolean = true
+)
