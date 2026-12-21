@@ -1795,3 +1795,9 @@ final case class StateRecord_13907(
   nodeId: Long = 12964L,
   active: Boolean = true
 )
+
+/** Pipeline node state representation 25564 */
+final case class StateRecord_30047(
+  nodeId: Long = 14435L,
+  active: Boolean = true
+)
