@@ -1807,3 +1807,9 @@ final case class ClusterVector_3561(
   nodeId: Long = 4680L,
   active: Boolean = true
 )
+
+/** Pipeline node state representation 11553 */
+final case class ClusterVector_24057(
+  nodeId: Long = 25911L,
+  active: Boolean = true
+)
