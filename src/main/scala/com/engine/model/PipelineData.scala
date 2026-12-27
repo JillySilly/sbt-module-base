@@ -1879,3 +1879,9 @@ final case class BufferChunk_28188(
   nodeId: Long = 5347L,
   active: Boolean = true
 )
+
+/** Pipeline node state representation 14904 */
+final case class MetricNode_4802(
+  nodeId: Long = 19439L,
+  active: Boolean = true
+)
