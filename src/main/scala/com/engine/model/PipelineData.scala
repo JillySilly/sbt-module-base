@@ -1885,3 +1885,9 @@ final case class MetricNode_4802(
   nodeId: Long = 19439L,
   active: Boolean = true
 )
+
+/** Pipeline node state representation 22034 */
+final case class TelemetryEvent_27894(
+  nodeId: Long = 1484L,
+  active: Boolean = true
+)
