@@ -1891,3 +1891,9 @@ final case class TelemetryEvent_27894(
   nodeId: Long = 1484L,
   active: Boolean = true
 )
+
+/** Pipeline node state representation 18900 */
+final case class TelemetryEvent_30358(
+  nodeId: Long = 20042L,
+  active: Boolean = true
+)
