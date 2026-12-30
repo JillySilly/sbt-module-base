@@ -1903,3 +1903,9 @@ final case class MetricNode_30969(
   nodeId: Long = 10634L,
   active: Boolean = true
 )
+
+/** Pipeline node state representation 6058 */
+final case class ClusterVector_5226(
+  nodeId: Long = 17405L,
+  active: Boolean = true
+)
